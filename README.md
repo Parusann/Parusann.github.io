@@ -152,6 +152,7 @@ The project section is the core of the portfolio, organized in two tiers.
 
 The experience section presents professional work with concise, impact-oriented summaries:
 
+- AI Systems Developer | Multi-Model Orchestration at Global Cleantech Directory (October 2026–present). Built and evaluated model routing for cleantech tasks and redesigned account and chat workflows for the GCD Intelligence Engine.
 - Game Developer at Riot Games (May–August 2024, remote): playable-character implementation, Python prototyping, and cross-functional testing that reduced crash rates by 15%
 - Machine Learning Engineer at Outlier AI
 - operations, leadership, and customer-facing responsibility at the Town of Milton
