@@ -1351,6 +1351,12 @@ nav.scrolled {
   margin-bottom: 12px;
 }
 
+.exp-company a {
+  color: var(--pen);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .exp-desc {
   color: var(--sub);
   font-size: 15px;

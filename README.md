@@ -114,7 +114,7 @@ This is not a generic template portfolio. It is a custom-built static site with 
 | Project | Focus Area | Stack | What Makes It Strong |
 | --- | --- | --- | --- |
 | Xenolinguist | Linguistic research workbench | Electron, React 19, TypeScript, whisper.cpp, Transformers.js, Vite | Published unsigned v1.1.0-rc.1 Windows prerelease; typed parsing, grounded induction and active elicitation; 529 unit tests and 56 workbench checks per platform at the frozen release checkpoint |
-| [GCD Intelligence Engine](https://parusann.github.io/#project-gcd) | Employer project for Global Cleantech Directory | Multi-model routing, backend APIs | Evaluated response quality, latency, token use, and estimated cost on cleantech tasks and redesigned account workflows |
+| [GCD Intelligence Engine](https://parusann.github.io/#project-gcd) | Employer project for [Global Cleantech Directory](https://globalcleantechdirectory.ca/) | Multi-model routing, backend APIs | Evaluated response quality, latency, token use, and estimated cost on cleantech tasks and redesigned account workflows |
 | Bingery | Full-stack product build | Python, Flask, React, SQLite, Fly.io, Claude API | 14,000+ titles served by 75 REST routes, JWT auth, AniList GraphQL sync, 690+ automated tests, live as an installable PWA |
 | Pulsar-V | CPU design and verification | SystemVerilog, cocotb, riscv-formal, Yosys + nextpnr | Single-cycle and 5-stage pipelined RV32I cores; 38/38 RV32I and 1/1 Zifencei architecture checks vs the SAIL golden model; 43/43 formal checks; 38.8 MHz post-route on ECP5-85F |
 | LaunchLedger | Data engineering and analytics | DuckDB, dbt, SQL, Python | Vendor due diligence on the orbital launch market: 44 passing dbt tests, window-function SQL analyses, empirical-Bayes reliability ranking, static SVG dashboard |
@@ -155,7 +155,7 @@ The experience section presents professional work with concise, impact-oriented 
 
 - AI Systems Developer | Multi-Model Orchestration at Global Cleantech Directory (October 2026–present). Built and evaluated model routing for cleantech tasks and redesigned account and chat workflows for the GCD Intelligence Engine.
 - Game Developer at Riot Games (May–August 2024, remote): playable-character implementation, Python prototyping, and cross-functional testing that reduced crash rates by 15%
-- Machine Learning Engineer at Outlier AI
+- Former Machine Learning Engineer at Outlier AI (contract)
 - operations, leadership, and customer-facing responsibility at the Town of Milton
 
 ### 5. Research Papers
