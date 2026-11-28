@@ -24,12 +24,12 @@
   <text x="68" y="342" fill="#1B211D" font-family="'Newsreader', Georgia, serif" font-size="96" font-weight="500">Natheeswaran</text>
 
   <!-- tagline -->
-  <text x="72" y="402" fill="#4A554E" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="24">Computer Engineering student building <tspan fill="#1B211D" font-family="'Newsreader', Georgia, serif" font-style="italic">AI-driven</tspan>,</text>
-  <text x="72" y="436" fill="#4A554E" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="24">full-stack, and scalable backend systems.</text>
+  <text x="72" y="402" fill="#4A554E" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="24">Computer Engineering student and AI Systems Developer</text>
+  <text x="72" y="436" fill="#4A554E" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="24">at Global Cleantech Directory.</text>
 
   <!-- status -->
   <circle cx="78" cy="474" r="4.5" fill="#1F6B45" opacity="0.9"/>
-  <text x="92" y="480" fill="#1F6B45" font-family="'JetBrains Mono', Consolas, monospace" font-size="15">Seeking internship &amp; co-op opportunities</text>
+  <text x="92" y="480" fill="#1F6B45" font-family="'JetBrains Mono', Consolas, monospace" font-size="15">May 2027 co-op · 8, 12, or 16 months</text>
 
   <!-- buttons -->
   <g>

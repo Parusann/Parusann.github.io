@@ -12,7 +12,7 @@
                                   in assets/papers/ yet; the paper is
                                   EXCLUDED from the rendered section so
                                   no dead link ever ships
-     featured boolean one paper may be featured (wide card). Optional.
+     figure   object  image, alt text and caption for the lead analysis. Optional.
      title    string  full manuscript title, as printed in the PDF
      short    string  compact title for the beamline station
      stage    string  trajectory stage label for the beamline station
@@ -63,7 +63,6 @@ window.PAPERS = [
   {
     id: 'antimatter-symmetry',
     status: 'live',
-    featured: true,
     title: 'Antimatter at CERN: Precision Symmetry Tests from Antiprotons to Antihydrogen',
     short: 'Antimatter at CERN',
     stage: 'Antimatter foundations',
@@ -136,6 +135,14 @@ window.PAPERS = [
   {
     id: 'zboson-open-data',
     status: 'live',
+    figure: {
+      heading: 'Reconstructing the Z-boson peak in CMS data',
+      src: 'assets/papers/z-window-fit.webp',
+      width: 1260,
+      height: 996,
+      alt: 'CMS dimuon event counts peak near 91 GeV. The fitted curve follows the peak, while the lower panel shows systematic deviations in the 75–86 GeV range.',
+      caption: 'Figure 3. CMS event counts in 0.5 GeV bins. The lower panel shows where the fitted curve departs from the data.'
+    },
     title: 'Reconstructing the Z-Boson Peak from CERN Open Data: A Reproducible Dimuon Analysis',
     short: 'Z-Boson Peak from Open Data',
     stage: 'Reproducible open-data analysis',
@@ -144,7 +151,7 @@ window.PAPERS = [
     topic: 'Open-data analysis',
     year: '2026',
     format: 'PDF · 16 pp.',
-    summary: 'An independent, hands-on reconstruction of the CMS dimuon invariant-mass spectrum from CERN Open Data record 5202. It rebuilds the Z-boson peak from 83,761 Run 2011A events with provenance verification, data-quality auditing, a Voigt-plus-exponential resonance fit, and deliberately bounded statistical claims about what the education-derived dataset can support.',
+    summary: 'I reconstructed the mass of each muon pair in 83,761 CMS events. Of those, 12,108 fell in the 70–110 GeV window used for the fit. The fitted peak was 90.739 ± 0.026 GeV (fit uncertainty only). The pattern of residuals shows where the model misses the data and limits the precision of the result.',
     abstract: 'A visible resonance is not yet a measurement: its interpretation depends on provenance, event selection, kinematic reconstruction, detector response, and the adequacy of the statistical model. This study reconstructs the dimuon invariant-mass spectrum from 83,761 preselected CMS Run2011A events released as CERN Open Data record 5202. The analysis verifies the file checksum and documented selection, recomputes each event’s mass from the two muons’ transverse momentum, pseudorapidity, and azimuth, and audits the redundant Cartesian four-vector fields. The primary reconstruction correlates with the supplied mass at 0.999999895, whereas 2,998 events show at least one material discrepancy between redundant coordinate representations under the stated consistency tolerance. A binned Voigt-plus-exponential fit to 12,108 events from 70 to 110 GeV returns a descriptive peak parameter of 90.7392 ± 0.0258 GeV; 200 bootstrap resamples give a 95% percentile interval of 90.6877–90.7850 GeV. The peak remains stable across tested windows and bin widths, but a Pearson chi-squared per degree of freedom of 3.893 rejects any precision interpretation of the compact line-shape model. The result reproduces the central model-to-observable-to-evidence chain of collider analysis while remaining deliberately bounded: the education-derived file lacks the luminosity, trigger, efficiency, calibration, simulation, and systematic information required for a cross section, electroweak parameter extraction, or competitive Z-mass measurement.',
     why: 'This is the archive’s first hands-on analysis rather than a review: the full model-to-observable-to-evidence chain of collider physics executed end to end on public data. The bounded claims are the point — stating exactly what an education-derived open dataset can and cannot support treats reproducibility and honest inference as results in their own right.',
     tags: ['CERN Open Data', 'CMS', 'Z Boson', 'Dimuon Analysis', 'Reproducibility'],

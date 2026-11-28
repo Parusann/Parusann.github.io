@@ -39,7 +39,7 @@ The site is designed to do more than list experience. It presents my engineering
 
 - a bold landing section with motion and visual depth
 - two flagship project case studies with strong technical framing
-- a further-work carousel covering the rest of the project portfolio, ordered strongest first
+- a named index linking directly to all ten projects, including the GCD employer project
 - a self-authored research paper archive with in-page detail dialogs
 - a clear experience timeline and skills overview
 - a direct path for recruiters, collaborators, and hiring teams to contact me
@@ -52,13 +52,13 @@ The site is built with plain HTML, CSS, and JavaScript, plus GSAP and ScrollTrig
 | --- | --- |
 | Live portfolio | [parusann.github.io](https://parusann.github.io/) |
 | Role focus | Hardware/CPU design, software engineering, applied AI, and backend systems |
-| Opportunity status | Open to internship and co-op roles |
+| Co-op availability | May 2027 start for an 8-, 12-, or 16-month term |
 | Flagship case studies | 2 (Xenolinguist, Bingery) |
-| Further-work carousel | 7 projects, ordered strongest first |
+| Projects | 1 employer project, 2 featured case studies, and 7 further projects |
 | Research papers | Self-authored physics manuscripts with PDF downloads |
-| Experience entries | 3 |
+| Experience entries | 4 |
 | Core implementation | Static front end: HTML, CSS, JavaScript, GSAP + ScrollTrigger |
-| Signature interactions | Interactive grid, film-grain overlay, scroll choreography, sequential carousel, 3D card tilt |
+| Signature interactions | Interactive grid, film-grain overlay, scroll choreography, expandable project details, 3D card tilt |
 
 ## Recruiter Snapshot
 
@@ -66,13 +66,13 @@ If you are reviewing this repository as part of a hiring process, this portfolio
 
 - I build across the full stack in the widest sense — from a formally verified RISC-V CPU in SystemVerilog, through backend systems and data pipelines, to polished front-end and desktop apps
 - my strongest interests sit at the intersection of computer architecture, applied AI, and product-focused software engineering
-- I am actively seeking internship and co-op opportunities where I can contribute quickly and keep growing as a builder
+- I am available in May 2027 for an 8-, 12-, or 16-month co-op
 
 What you will find in this repo and on the live site:
 
 - a custom portfolio instead of a recycled template
 - flagship case studies with concrete, verifiable technical claims
-- a carousel of further projects spanning hardware, data, ML systems, and backend work
+- a directly linkable project index spanning hardware, data, ML systems, and backend work
 - self-authored technical manuscripts that show scientific writing ability
 - direct contact paths for follow-up
 
@@ -86,7 +86,7 @@ This is not a generic template portfolio. It is a custom-built static site with 
 - editorial "field notes" framing with figure-numbered captions across every section
 - hero with a framed, duotone field-capture image on a sage mount and a skills ticker
 - real product screenshots for both flagship case studies
-- pure-CSS schematic diagrams for every carousel project — no image assets
+- pure-CSS schematic diagrams for all seven further projects — no image assets
 - editorial typography using `Newsreader`, `IBM Plex Sans`, and `JetBrains Mono`
 
 ### Interaction design
@@ -94,7 +94,7 @@ This is not a generic template portfolio. It is a custom-built static site with 
 - canvas-based interactive grid that reacts to cursor position
 - animated film-grain noise overlay for atmosphere
 - GSAP + ScrollTrigger choreography layered over an `IntersectionObserver` reveal system
-- sequential further-work carousel with keyboard and dot navigation
+- native project disclosures with keyboard navigation and linkable article fragments
 - mouse-reactive 3D tilt and glare on glass cards
 - active navigation state tracking while scrolling
 - mobile navigation toggle for smaller screens
@@ -105,7 +105,7 @@ This is not a generic template portfolio. It is a custom-built static site with 
 
 - strong engineering-focused introduction
 - two deep flagship case studies instead of shallow one-line summaries
-- a deliberate best-first ordering of further work, leading with CPU design
+- an employer project on model routing and seven further projects with visible titles
 - research writing presented with honest framing (independent manuscripts, clearly marked as not peer-reviewed)
 - professional experience, certifications, and active learning areas all in one place
 
@@ -114,12 +114,13 @@ This is not a generic template portfolio. It is a custom-built static site with 
 | Project | Focus Area | Stack | What Makes It Strong |
 | --- | --- | --- | --- |
 | Xenolinguist | Linguistic research workbench | Electron, React 19, TypeScript, whisper.cpp, Transformers.js, Vite | Published unsigned v1.1.0-rc.1 Windows prerelease; typed parsing, grounded induction and active elicitation; 529 unit tests and 56 workbench checks per platform at the frozen release checkpoint |
+| [GCD Intelligence Engine](https://parusann.github.io/#project-gcd) | Employer project for Global Cleantech Directory | Multi-model routing, backend APIs | Evaluated response quality, latency, token use, and estimated cost on cleantech tasks and redesigned account workflows |
 | Bingery | Full-stack product build | Python, Flask, React, SQLite, Fly.io, Claude API | 14,000+ titles served by 75 REST routes, JWT auth, AniList GraphQL sync, 690+ automated tests, live as an installable PWA |
 | Pulsar-V | CPU design and verification | SystemVerilog, cocotb, riscv-formal, Yosys + nextpnr | Single-cycle and 5-stage pipelined RV32I cores; 38/38 RV32I and 1/1 Zifencei architecture checks vs the SAIL golden model; 43/43 formal checks; 38.8 MHz post-route on ECP5-85F |
 | LaunchLedger | Data engineering and analytics | DuckDB, dbt, SQL, Python | Vendor due diligence on the orbital launch market: 44 passing dbt tests, window-function SQL analyses, empirical-Bayes reliability ranking, static SVG dashboard |
-| EdgeSpark | ML systems research | ROCm on RX 7900 XTX | Quantized speculative decoding on a single consumer AMD GPU, with a confidence-head calibration study |
+| EdgeSpark | ML systems research | ROCm on RX 7900 XTX | Verified token-identical greedy output on Qwen3-4B at a measured 9.5 GB FP16 peak. INT8 throughput gains are modeled and await hardware validation. |
 
-The further-work carousel also covers Parley (offline push-to-talk dictation for Windows), the Distributed URL Shortener (Go, Redis, PostgreSQL, Docker), ZenithSpectra (AI science-intelligence platform), and the Bookstore Management System (Java Swing, State pattern).
+The further-work index also covers Parley (offline push-to-talk dictation for Windows), the Distributed URL Shortener (Go, Redis, PostgreSQL, Docker), ZenithSpectra (AI science-intelligence platform), and the Bookstore Management System (Java Swing, State pattern).
 
 ## Site Sections
 
@@ -139,14 +140,14 @@ It is supported by highlight cards covering full-stack development, AI and machi
 
 ### 3. Featured Projects
 
-The project section is the core of the portfolio, organized in two tiers.
+The project index links to the GCD Intelligence Engine employer project, two featured case studies, and seven expandable project articles.
 
 **Flagship case studies** — full-width articles with real product screenshots, tech stacks, and key technical achievements:
 
 - **Xenolinguist** — local linguistic research workbench with typed parsing, grounded grammar induction, arithmetic grammars, active questions and controlled AI proposals. Published unsigned Windows v1.1.0-rc.1 prerelease. The frozen release passes 529 unit tests and 56 workbench browser checks per platform; independent installation and upgrade acceptance verifies 3,779 files and nine archive round trips. The supplied-grammar synthetic experiment scores 150/150 withheld meanings across 30 languages. [Evidence and limitations](https://github.com/Parusann/Xenolinguist/blob/main/docs/verification/w25-release/README.md).
 - **Bingery** — AI-powered anime discovery platform with personalized Claude recommendations, live as an installable PWA. Flask + React over a SQLite catalog of 14,000+ titles on Fly.io, with 75 REST routes, JWT auth, collaborative genre voting, live search autocomplete, AniList GraphQL integration, and 690+ automated tests.
 
-**Further-work carousel** — seven more projects, ordered strongest first, each drawn as a pure-CSS schematic: Pulsar-V, LaunchLedger, EdgeSpark, Parley, Distributed URL Shortener, ZenithSpectra, and the Bookstore Management System.
+**Further work** — seven named disclosure rows with diagrams and direct links: Pulsar-V, LaunchLedger, EdgeSpark, Parley, Distributed URL Shortener, ZenithSpectra, and the Bookstore Management System.
 
 ### 4. Experience
 
@@ -195,7 +196,7 @@ The final section makes outreach easy through email, LinkedIn, GitHub, and phone
 - canvas rendering for the interactive background and noise overlay
 - data-driven rendering for the research paper archive
 - per-module fault isolation, so a failure in one interaction cannot break the others
-- DOM event handling for mouse movement, scroll state, carousel controls, and mobile navigation
+- DOM event handling for mouse movement, scroll state, project disclosures, and mobile navigation
 
 ## Project Structure
 
@@ -224,15 +225,15 @@ The final section makes outreach easy through email, LinkedIn, GitHub, and phone
 
 ### `index.html`
 
-Defines the complete site structure: navigation, hero, about, featured projects (flagship cases plus the further-work carousel), experience, research papers, skills and certifications, contact, and footer. Includes structured data, Open Graph tags, and per-image dimensions for stable layout.
+Defines the complete site structure: navigation, hero, about, featured projects (employer project, featured cases, and the further-work index), experience, research papers, skills and certifications, contact, and footer. Includes structured data, Open Graph tags, and per-image dimensions for stable layout.
 
 ### `css/styles.css`
 
-Contains the full visual system for the site: theme variables, layout rules, glass card styling, hero styling, flagship case layouts, carousel and schematic diagram styles, paper archive styling, responsive behavior, animation states, and `prefers-reduced-motion` fallbacks.
+Contains the full visual system for the site: theme variables, layout rules, glass card styling, hero styling, flagship case layouts, project disclosure and schematic diagram styles, paper archive styling, responsive behavior, animation states, and `prefers-reduced-motion` fallbacks.
 
 ### `js/main.js`
 
-Handles core site interactivity as independent modules — interactive grid canvas, noise overlay, reveal effects, navbar state, smooth in-page scrolling, mobile menu, 3D card tilt, and the further-work carousel. Each module is wrapped so one failure cannot disable the rest.
+Handles core site interactivity as independent modules — interactive grid canvas, noise overlay, reveal effects, navbar state, smooth in-page scrolling, mobile menu, 3D card tilt, and project disclosure layout updates. Each module is wrapped so one failure cannot disable the rest.
 
 ### `js/motion.js`
 

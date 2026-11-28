@@ -13,6 +13,7 @@
 
   var papers = (window.PAPERS || []).filter(function (p) { return p.status === 'live'; });
   var grid = document.getElementById('papers-grid');
+  var feature = document.getElementById('papers-feature');
   var beam = document.getElementById('papers-beamline');
   var count = document.getElementById('papers-count');
   if (!grid || papers.length === 0) return;
@@ -70,7 +71,7 @@
     return (
       '<div class="paper-actions">' +
         '<a class="btn btn-ink btn-sm" href="' + esc(p.pdf) + '" target="_blank" rel="noopener">' +
-          'Read PDF <span class="btn-arrow">&#8599;</span>' +
+          (p.figure ? 'Read the analysis (PDF)' : 'Read PDF') + ' <span class="btn-arrow">&#8599;</span>' +
           '<span class="sr-only"> — ' + esc(p.title) + ' (opens in a new tab)</span>' +
         '</a>' +
         '<button type="button" class="btn btn-line btn-sm paper-details" data-paper="' + esc(p.id) + '" aria-haspopup="dialog">' +
@@ -81,8 +82,26 @@
   }
 
   function cardHTML(p, i) {
+    if (p.figure) {
+      return (
+        '<article class="paper-card featured rv" id="paper-' + esc(p.id) + '" aria-labelledby="pt-' + esc(p.id) + '">' +
+          '<div class="pc-main">' +
+            '<div class="paper-kind"><span class="pk-type">' + esc(p.type) + '</span> · ' + esc(p.year) + '</div>' +
+            '<h3 id="pt-' + esc(p.id) + '">' + esc(p.figure.heading) + '</h3>' +
+            '<p class="paper-sum">' + esc(p.summary) + '</p>' +
+            actionsHTML(p) +
+          '</div>' +
+          '<figure class="pc-figure">' +
+            '<a href="' + esc(p.figure.src) + '" aria-label="View the full-size figure for ' + esc(p.short) + '">' +
+              '<img src="' + esc(p.figure.src) + '" width="' + esc(p.figure.width) + '" height="' + esc(p.figure.height) + '" alt="' + esc(p.figure.alt) + '" loading="lazy">' +
+            '</a>' +
+            '<figcaption>' + esc(p.figure.caption) + '</figcaption>' +
+          '</figure>' +
+        '</article>'
+      );
+    }
     return (
-      '<article class="paper-card rv' + (p.featured ? ' featured' : '') + '" id="paper-' + esc(p.id) + '"' +
+      '<article class="paper-card rv" id="paper-' + esc(p.id) + '"' +
         ' aria-labelledby="pt-' + esc(p.id) + '">' +
         '<div class="pc-main">' +
           '<div class="paper-cap">' +
@@ -103,7 +122,10 @@
   }
 
   grid.className = 'papers-grid';
-  grid.innerHTML = papers.map(cardHTML).join('');
+  papers.forEach(function (p, i) {
+    var container = p.figure ? feature : grid;
+    container.insertAdjacentHTML('beforeend', cardHTML(p, i));
+  });
 
   if (count) {
     count.textContent = pad(papers.length) + ' manuscripts · bundled as one archive';

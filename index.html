@@ -14,21 +14,18 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
-<!-- Open Graph / Twitter (asset to produce: assets/og-cover.png 1200x630, #F3F0E8 paper,
-     faint pen-green graph grid, "Parusan Natheeswaran" in Newsreader ink, mono line
-     "Computer Engineer · Seeking internship & co-op", one green-ink astronaut plate at right.
-     Replaces the old dark social-preview.png.) -->
+<!-- Open Graph and Twitter share card -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://parusann.github.io/">
 <meta property="og:title" content="Parusan Natheeswaran — Computer Engineer">
-<meta property="og:description" content="Computer Engineering student and AI Systems Developer at Global Cleantech Directory. Open to internships and co-ops.">
-<meta property="og:image" content="assets/og-cover.png">
+<meta property="og:description" content="Computer Engineering student and AI Systems Developer at Global Cleantech Directory. Available May 2027 for an 8-, 12-, or 16-month co-op.">
+<meta property="og:image" content="https://parusann.github.io/assets/og-cover.png?v=20261127">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Parusan Natheeswaran — Computer Engineer">
-<meta name="twitter:description" content="Computer Engineering student and AI Systems Developer at Global Cleantech Directory. Open to internships and co-ops.">
-<meta name="twitter:image" content="assets/og-cover.png">
+<meta name="twitter:description" content="Computer Engineering student and AI Systems Developer at Global Cleantech Directory. Available May 2027 for an 8-, 12-, or 16-month co-op.">
+<meta name="twitter:image" content="https://parusann.github.io/assets/og-cover.png?v=20261127">
 
 <script type="application/ld+json">
 {
@@ -52,7 +49,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=20260720b">
+<link rel="stylesheet" href="css/styles.css?v=20261127">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -69,12 +66,12 @@
 <nav id="navbar">
   <div class="nav-inner">
     <a href="#hero" class="logo">parusan.dev<span class="caret">_</span></a>
-    <button class="mob-tog" aria-label="Toggle menu" aria-expanded="false">
+    <button type="button" class="mob-tog" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-links">
       <span class="mob-line"></span>
       <span class="mob-line"></span>
       <span class="mob-line"></span>
     </button>
-    <div class="nav-links">
+    <div id="primary-links" class="nav-links">
       <a href="#hero" data-nav>Home</a>
       <a href="#about" data-nav>About</a>
       <a href="#projects" data-nav>Projects</a>
@@ -86,7 +83,7 @@
   </div>
 </nav>
 
-<main id="main">
+<main id="main" tabindex="-1">
 
 <!-- Hero -->
 <section id="hero" class="hero">
@@ -98,12 +95,12 @@
         <p class="hero-tag rv">I study Computer Engineering and build <em>AI systems</em> at Global Cleantech Directory, where I evaluate how different models handle cleantech tasks.</p>
         <div class="hero-seek rv">
           <span class="pulse-dot"></span>
-          Seeking internship &amp; co-op opportunities
+          Available May 2027 for an 8-, 12-, or 16-month co-op
         </div>
         <div class="hero-btns rv">
           <a href="#projects" class="btn btn-ink">View projects <span class="btn-arrow">&darr;</span></a>
           <a href="#contact" class="btn btn-line">Get in touch</a>
-          <a href="assets/Parusan_Natheeswaran_Resume.pdf" class="btn btn-line" download>Download résumé <span class="btn-arrow">&darr;</span></a>
+          <a href="assets/Parusan_Natheeswaran_Resume.pdf?v=20261127" class="btn btn-line" download>Download résumé <span class="btn-arrow">&darr;</span></a>
         </div>
         <div class="hero-links rv">
           <a href="https://github.com/Parusann" target="_blank" rel="noopener"><span class="link-arrow">&rarr;</span> GitHub</a>
@@ -194,11 +191,37 @@
     <div class="section-header" data-reveal>
       <div class="flabel rv">fig. 02 — selected work</div>
       <h2 class="ftitle rv">Selected work.</h2>
-      <p class="fsub rv">Problem, approach, what shipped — documented end to end.</p>
     </div>
+    <ul class="project-index" aria-label="Project index">
+      <li><a href="#project-gcd">GCD Intelligence Engine</a></li>
+      <li><a href="#project-xenolinguist">Xenolinguist</a></li>
+      <li><a href="#project-bingery">Bingery</a></li>
+      <li><a href="#project-pulsar-v">Pulsar-V</a></li>
+      <li><a href="#project-launchledger">LaunchLedger</a></li>
+      <li><a href="#project-edgespark">EdgeSpark</a></li>
+      <li><a href="#project-parley">Parley</a></li>
+      <li><a href="#project-distributed-url-shortener">Distributed URL Shortener</a></li>
+      <li><a href="#project-zenithspectra">ZenithSpectra</a></li>
+      <li><a href="#project-bookstore">Bookstore Management System</a></li>
+    </ul>
     <div class="proj-list">
 
-      <article class="case" data-reveal>
+      <article class="employer-project" id="project-gcd" tabindex="-1" aria-labelledby="gcd-project-title">
+        <div>
+          <p class="case-index">Employer project &middot; Global Cleantech Directory</p>
+          <h3 id="gcd-project-title">GCD Intelligence Engine</h3>
+        </div>
+        <div>
+          <p class="proj-sum">I built the model-routing logic and backend integrations for a cleantech AI prototype. The router considers the task, the context it needs, measured model performance, and estimated inference cost.</p>
+          <ul class="proj-hl">
+            <li>Compared routing configurations on response quality, latency, token usage, and estimated cost per request. Documented failure cases and recommendations for managing context as usage scales.</li>
+            <li>Redesigned chat and onboarding for individuals and companies. Tested 123 page and viewport combinations across 17 pages, from 320 to 1,440 pixels wide.</li>
+            <li>Connected account flows to backend APIs and synchronized sign-out across browser tabs. Verified logout in 24 browser flows across 12 pages and both account types.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case" id="project-xenolinguist" tabindex="-1" aria-labelledby="xenolinguist-title" data-reveal>
         <div class="case-plate rv">
           <div class="mount proj-plate" data-tilt>
             <img src="assets/xenolinguist-research.png" alt="Xenolinguist showing a symbolic derivation with its rule, lexical stem and meaning tree" width="1440" height="900" loading="lazy">
@@ -207,7 +230,7 @@
         </div>
         <div class="proj-info rv">
           <div class="case-index">case 01 &middot; research engineering</div>
-          <h3>Xenolinguist</h3>
+          <h3 id="xenolinguist-title">Xenolinguist</h3>
           <p class="proj-sum">A linguistic research workbench that connects observations to executable grammar and traceable translations. Published as an unsigned Windows v1.1.0-rc.1 prerelease, with reproducible experiments and independently tested installation and recovery.</p>
           <p class="case-note"><b>Problem</b> &mdash; compare linguistic explanations without hiding uncertainty. <b>Approach</b> &mdash; typed parsing, grounded rule search, arithmetic grammars and active questions, with local AI proposals reviewed against evidence.</p>
           <div class="tech-line">React 19 <span>&middot;</span> TypeScript <span>&middot;</span> Electron <span>&middot;</span> Node.js <span>&middot;</span> Ollama <span>&middot;</span> whisper.cpp <span>&middot;</span> Transformers.js</div>
@@ -218,14 +241,14 @@
             <li>Independent installation and upgrade acceptance: 3,779 packaged files, nine archive round trips and real native execution</li>
           </ul>
           <div class="proj-links">
-            <a href="https://github.com/Parusann/Xenolinguist" target="_blank" rel="noopener" class="btn btn-ink btn-sm">GitHub &rarr;</a>
-            <a href="https://github.com/Parusann/Xenolinguist/releases/tag/v1.1.0-rc.1" target="_blank" rel="noopener" class="btn btn-line btn-sm">Download RC &rarr;</a>
-            <a href="https://parusann.github.io/Xenolinguist/#research" target="_blank" rel="noopener" class="btn btn-line btn-sm">Research demo &rarr;</a>
+            <a href="https://parusann.github.io/Xenolinguist/#research" target="_blank" rel="noopener" class="btn btn-ink btn-sm">Try the research demo &rarr;</a>
+            <a href="https://github.com/Parusann/Xenolinguist" target="_blank" rel="noopener" class="btn btn-line btn-sm">View code &rarr;</a>
+            <a href="https://github.com/Parusann/Xenolinguist/releases/tag/v1.1.0-rc.1" target="_blank" rel="noopener" class="btn btn-line btn-sm">Download Windows RC &rarr;</a>
           </div>
         </div>
       </article>
 
-      <article class="case flip" data-reveal>
+      <article class="case flip" id="project-bingery" tabindex="-1" aria-labelledby="bingery-title" data-reveal>
         <div class="case-plate rv">
           <div class="mount proj-plate" data-tilt>
             <img src="assets/bingery-hero.jpg" alt="Bingery landing page — cinematic dark UI with an AI recommendation card and a top-rated anime shelf" width="1280" height="800" loading="lazy">
@@ -234,7 +257,7 @@
         </div>
         <div class="proj-info rv">
           <div class="case-index">case 02 &middot; installable pwa</div>
-          <h3>Bingery</h3>
+          <h3 id="bingery-title">Bingery</h3>
           <p class="proj-sum">AI-powered anime discovery and tracking platform — a conversational guide that understands taste ("recommend me something like Re:Zero"), backed by a custom similarity engine and a studio-grade design system. Live as an installable PWA.</p>
           <p class="case-note"><b>Problem</b> &mdash; the usual anime feeds rank by what's trending, not your taste. <b>Approach</b> &mdash; a tag-similarity engine grounding a conversational AI guide.</p>
           <div class="tech-line">Python <span>&middot;</span> Flask <span>&middot;</span> React <span>&middot;</span> TypeScript <span>&middot;</span> Tailwind CSS <span>&middot;</span> Claude API <span>&middot;</span> Fly.io</div>
@@ -245,289 +268,273 @@
             <li>75 REST routes with JWT auth, AniList GraphQL sync, and 690+ automated tests (577 backend, 117 frontend) written TDD-first</li>
           </ul>
           <div class="proj-links">
-            <a href="https://github.com/Parusann/bingery" target="_blank" rel="noopener" class="btn btn-ink btn-sm">GitHub &rarr;</a>
-            <a href="https://bingery.fly.dev" target="_blank" rel="noopener" class="btn btn-line btn-sm">Live Demo &rarr;</a>
+            <a href="https://bingery.fly.dev" target="_blank" rel="noopener" class="btn btn-ink btn-sm">Try Bingery &rarr;</a>
+            <a href="https://github.com/Parusann/bingery" target="_blank" rel="noopener" class="btn btn-line btn-sm">View code &rarr;</a>
           </div>
         </div>
       </article>
 
-      <div class="further" data-reveal>
-        <div class="flabel rv">further work</div>
-        <div class="car rv" id="fw-car" role="region" aria-roledescription="carousel" aria-label="Further work projects">
-          <div class="car-head">
-            <h3 class="car-title" aria-live="polite">Pulsar-V</h3>
-            <div class="car-case">cpu design</div>
-          </div>
-          <div class="car-stage">
-
-            <article class="car-item on" data-name="Pulsar-V" data-case="cpu design" aria-roledescription="slide">
-              <h3 class="car-item-h">Pulsar-V</h3>
-              <div class="car-plate">
-                <div class="diagram" aria-hidden="true">
-                  <div class="flow">
-                    <div class="drow"><div class="dnode">RV32I RTL<small>two cores &middot; SystemVerilog</small></div></div>
-                    <div class="darr">&darr; <small>cocotb &middot; riscv-tests 41/41</small></div>
-                    <div class="drow">
-                      <div class="dnode hit">riscof vs SAIL<small>38/38 compliant</small></div>
-                      <div class="dnode">riscv-formal<small>43/43 proofs</small></div>
-                    </div>
-                    <div class="darr">&darr; <small>yosys &middot; nextpnr</small></div>
-                    <div class="drow"><div class="dnode">ECP5-85F<small>38.8 MHz &middot; timed</small></div></div>
+      <div class="further">
+        <h3 class="further-title">Further work</h3>
+        <details class="project-entry">
+          <summary id="pulsar-v-summary"><span>Pulsar-V</span><small>cpu design</small></summary>
+          <article class="project-detail" id="project-pulsar-v" tabindex="-1" aria-labelledby="pulsar-v-summary">
+            <div>
+              <div class="diagram" aria-hidden="true">
+                <div class="flow">
+                  <div class="drow"><div class="dnode">RV32I RTL<small>two cores &middot; SystemVerilog</small></div></div>
+                  <div class="darr">&darr; <small>cocotb &middot; riscv-tests 41/41</small></div>
+                  <div class="drow">
+                    <div class="dnode hit">riscof vs SAIL<small>38/38 compliant</small></div>
+                    <div class="dnode">riscv-formal<small>43/43 proofs</small></div>
                   </div>
-                  <div class="fig-foot"><b>38/38</b> arch-tests &middot; <b>43/43</b> formal checks</div>
+                  <div class="darr">&darr; <small>yosys &middot; nextpnr</small></div>
+                  <div class="drow"><div class="dnode">ECP5-85F<small>38.8 MHz &middot; timed</small></div></div>
                 </div>
-                <div class="proj-caption">fig. 02a — verification stack &middot; <span class="status">cpu design</span></div>
+                <div class="fig-foot"><b>38/38</b> arch-tests &middot; <b>43/43</b> formal checks</div>
               </div>
-              <div class="car-info">
-                <p class="proj-sum">A 5-stage pipelined RV32I CPU in SystemVerilog, built to be believed &mdash; full forwarding, a load-use interlock and a branch target buffer, with every claim backed by the official compliance suite, formal proofs, and FPGA timing reports committed to the repo.</p>
-                <ul class="proj-hl">
-                  <li>Passes the official RISC-V architecture tests against the SAIL reference model (38/38) plus 43/43 riscv-formal bounded proofs per core</li>
-                  <li>38.8 MHz post-route on an ECP5-85F, CPI 1.00&ndash;1.27 and 84&ndash;99.6% branch-prediction accuracy measured across four kernels</li>
-                </ul>
-                <div class="tech-line">SystemVerilog <span>&middot;</span> cocotb <span>&middot;</span> SymbiYosys <span>&middot;</span> riscof <span>&middot;</span> Yosys <span>&middot;</span> nextpnr</div>
-                <div class="proj-links">
-                  <a href="https://github.com/Parusann/pulsar-v" target="_blank" rel="noopener" class="btn btn-line btn-sm">GitHub &rarr;</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="car-item" data-name="LaunchLedger" data-case="data analytics" aria-roledescription="slide">
-              <h3 class="car-item-h">LaunchLedger</h3>
-              <div class="car-plate">
-                <div class="diagram" aria-hidden="true">
-                  <div class="flow">
-                    <div class="drow"><div class="dnode">GCAT<small>raw TSVs &middot; 2026-07 snapshot</small></div></div>
-                    <div class="darr">&darr; <small>load verbatim</small></div>
-                    <div class="drow"><div class="dnode">DuckDB<small>warehouse</small></div></div>
-                    <div class="darr">&darr; <small>dbt build &middot; 44 tests</small></div>
-                    <div class="drow">
-                      <div class="dnode hit">SQL analyses<small>windowed &middot; exports</small></div>
-                      <div class="dnode">Notebook<small>z-test &middot; shrinkage</small></div>
-                    </div>
-                    <div class="darr">&darr;</div>
-                    <div class="drow"><div class="dnode">Dashboard<small>GitHub Pages &middot; live</small></div></div>
-                  </div>
-                  <div class="fig-foot"><b>5.8&times;</b> first-flight failure multiple &middot; <b>44</b> dbt tests green</div>
-                </div>
-                <div class="proj-caption">fig. 02b — warehouse lineage &middot; <span class="status">data analytics</span></div>
-              </div>
-              <div class="car-info">
-                <p class="proj-sum">Vendor due diligence on the orbital launch market &mdash; a DuckDB + dbt warehouse over the full GCAT launch catalog, windowed SQL analyses, and a statistical notebook feeding a live dashboard.</p>
-                <ul class="proj-hl">
-                  <li>New rockets fail 5.8&times; more &mdash; flights 1&ndash;5 fail 32.7% vs 5.6% after (two-proportion z-test, z&nbsp;=&nbsp;19.55)</li>
-                  <li>Empirical-Bayes shrinkage re-ranks fleet reliability; 44 dbt schema tests keep the warehouse honest</li>
-                </ul>
-                <div class="tech-line">SQL <span>&middot;</span> DuckDB <span>&middot;</span> dbt <span>&middot;</span> Python <span>&middot;</span> GitHub Pages</div>
-                <div class="proj-links">
-                  <a href="https://github.com/Parusann/LaunchLedger" target="_blank" rel="noopener" class="btn btn-line btn-sm">GitHub &rarr;</a>
-                  <a href="https://parusann.github.io/LaunchLedger/" target="_blank" rel="noopener" class="btn btn-line btn-sm">Dashboard &rarr;</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="car-item" data-name="EdgeSpark" data-case="ml systems" aria-roledescription="slide">
-              <h3 class="car-item-h">EdgeSpark</h3>
-              <div class="car-plate">
-                <div class="diagram" aria-hidden="true">
-                  <div class="flow">
-                    <div class="drow"><div class="dnode">Drafter<small>INT8/NF4 &middot; proposes</small></div></div>
-                    <div class="darr">&darr; <small>calibrated confidence</small></div>
-                    <div class="drow"><div class="dnode">Policy<small>verify length &#8467;</small></div></div>
-                    <div class="darr">&darr;</div>
-                    <div class="drow">
-                      <div class="dnode hit">Verifier<small>exact accept / reject</small></div>
-                      <div class="dnode">Output<small>token-identical</small></div>
-                    </div>
-                  </div>
-                  <div class="fig-foot"><b>token-exact</b> output &middot; <b>+43%</b> modelled throughput</div>
-                </div>
-                <div class="proj-caption">fig. 02c — draft / verify loop &middot; <span class="status">ml systems</span></div>
-              </div>
-              <div class="car-info">
-                <p class="proj-sum">Quantized speculative decoding on a single consumer AMD GPU — same model, same machine, faster, provably the same output — plus a study of what quantization does to a confidence head.</p>
-                <ul class="proj-hl">
-                  <li>Exactness guarantee validated on real Qwen3-4B — greedy output token-for-token identical to the verifier alone</li>
-                  <li>+43% code / +36% chat modelled throughput on an RX 7900 XTX, in 9.5 GB of VRAM measured</li>
-                </ul>
-                <div class="tech-line">Python <span>&middot;</span> PyTorch <span>&middot;</span> ROCm <span>&middot;</span> Transformers <span>&middot;</span> NumPy</div>
-                <div class="proj-links">
-                  <a href="https://github.com/Parusann/edgespark" target="_blank" rel="noopener" class="btn btn-line btn-sm">GitHub &rarr;</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="car-item" data-name="Parley" data-case="desktop tool" aria-roledescription="slide">
-              <h3 class="car-item-h">Parley</h3>
-              <div class="car-plate">
-                <div class="diagram" aria-hidden="true">
-                  <div class="flow">
-                    <div class="drow"><div class="dnode">Hotkey<small>hold &middot; 0.5s pre-roll</small></div></div>
-                    <div class="darr">&darr; <small>TEN-VAD gate</small></div>
-                    <div class="drow"><div class="dnode hit">Whisper<small>Vulkan GPU &middot; warm server</small></div></div>
-                    <div class="darr">&darr; <small>vocab correction</small></div>
-                    <div class="drow"><div class="dnode">Cursor<small>pastes in any app</small></div></div>
-                  </div>
-                  <div class="fig-foot"><b>~135 ms</b> round-trip &middot; <b>100%</b> offline</div>
-                </div>
-                <div class="proj-caption">fig. 02d — dictation pipeline &middot; <span class="status">desktop tool</span></div>
-              </div>
-              <div class="car-info">
-                <p class="proj-sum">Push-to-talk voice dictation for Windows — hold a key, speak, and clean text lands at the cursor in any app. Whisper runs entirely on your machine: no account, no telemetry, no network.</p>
-                <ul class="proj-hl">
-                  <li>~135 ms warm dictation round-trip with large-v3-turbo held in VRAM by a whisper.cpp Vulkan server</li>
-                  <li>Deterministic fuzzy vocab correction snaps near-misses to your own terms with zero hallucination</li>
-                  <li>SHA-256-pinned GPU runtime, automatic CPU fallback, built-in doctor and self-test commands, and 186 pytest tests in CI</li>
-                </ul>
-                <p class="case-note">Built on the MIT-licensed <a href="https://github.com/drajb/whisper-local" target="_blank" rel="noopener">whisper-local</a>, extended with the GPU path, overlay, and vocabulary engine.</p>
-                <div class="tech-line">Python <span>&middot;</span> whisper.cpp <span>&middot;</span> faster-whisper <span>&middot;</span> Vulkan <span>&middot;</span> Ollama <span>&middot;</span> Tkinter</div>
-                <div class="proj-links">
-                  <a href="https://github.com/Parusann/parley" target="_blank" rel="noopener" class="btn btn-line btn-sm">GitHub &rarr;</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="car-item" data-name="Distributed URL Shortener" data-case="backend" aria-roledescription="slide">
-              <h3 class="car-item-h">Distributed URL Shortener</h3>
-              <div class="car-plate">
-                <div class="diagram" aria-hidden="true">
-                  <div class="flow">
-                    <div class="drow"><div class="dnode">Client<small>GET /:slug</small></div></div>
-                    <div class="darr">&darr;</div>
-                    <div class="drow"><div class="dnode">Go API<small>REST handler</small></div></div>
-                    <div class="darr">&darr; <small>resolve</small></div>
-                    <div class="drow">
-                      <div class="dnode hit">Redis<small>cache hit</small></div>
-                      <div class="dnode">PostgreSQL<small>miss &middot; indexed</small></div>
-                    </div>
-                    <div class="darr">&darr;</div>
-                    <div class="drow"><div class="dnode">Docker<small>containerized</small></div></div>
-                  </div>
-                  <div class="fig-foot"><b>~3,500</b> req/s &middot; <b>0%</b> errors (k6)</div>
-                </div>
-                <div class="proj-caption">fig. 02e — request path &middot; <span class="status">backend</span></div>
-              </div>
-              <div class="car-info">
-                <p class="proj-sum">Horizontally scalable link shortener: stateless Go replicas behind nginx, coordination-free ID generation, a Redis-fronted read path, and write-behind click analytics.</p>
-                <ul class="proj-hl">
-                  <li>~3,500 req/s at 0% errors on the cached redirect path (k6, 100 VUs, 3 replicas), measured and reproducible</li>
-                  <li>Cache-aside with singleflight and negative caching, Redis Lua rate limiting, Prometheus + Grafana</li>
-                </ul>
-                <div class="tech-line">Go <span>&middot;</span> Redis <span>&middot;</span> PostgreSQL <span>&middot;</span> Docker <span>&middot;</span> REST APIs</div>
-                <div class="proj-links">
-                  <a href="https://github.com/Parusann/distributed-url-shortener" target="_blank" rel="noopener" class="btn btn-line btn-sm">GitHub &rarr;</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="car-item" data-name="ZenithSpectra" data-case="full-stack ai" aria-roledescription="slide">
-              <h3 class="car-item-h">ZenithSpectra</h3>
-              <div class="car-plate">
-                <div class="diagram" aria-hidden="true">
-                  <div class="wire">
-                    <div class="wire-top"><span class="wire-dot"></span><span class="wire-dot"></span><span class="wire-dot"></span><span class="wire-title">ZenithSpectra</span></div>
-                    <div class="wire-toolbar">
-                      <div class="wire-search">Ask with sources&hellip;</div>
-                      <div class="wire-add">Ask AI</div>
-                      <div class="wire-count">live</div>
-                    </div>
-                    <div class="wire-body">
-                      <div class="wire-side">
-                        <div class="wire-nav on">Space</div>
-                        <div class="wire-nav">Quantum</div>
-                        <div class="wire-nav">Theoretical</div>
-                        <div class="wire-nav">Frontier</div>
-                      </div>
-                      <div class="wire-grid">
-                        <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
-                        <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
-                        <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
-                        <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
-                        <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
-                        <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="fig-foot"><b>credibility-ranked</b> sources &middot; <b>grounded</b> Q&amp;A</div>
-                </div>
-                <div class="proj-caption">fig. 02f — interface schematic &middot; <span class="status">full-stack ai</span></div>
-              </div>
-              <div class="car-info">
-                <p class="proj-sum">AI-powered science intelligence platform tracking live developments in space exploration and frontier physics — ranks source credibility, surfaces trending topics, and answers questions with source-backed summaries.</p>
-                <ul class="proj-hl">
-                  <li>Ranks source credibility so readers can judge where every claim comes from</li>
-                  <li>Grounded summaries and source-backed Q&amp;A via Gemma 4 (E4B) on Ollama, run as a private Fly GPU app</li>
-                  <li>Fine-tuned Gemma 4 E4B with QLoRA (PEFT + TRL) on a Radeon RX 7900 XTX, using generated training data matched to the platform's prompts</li>
-                </ul>
-                <div class="tech-line">Next.js <span>&middot;</span> TypeScript <span>&middot;</span> Tailwind CSS <span>&middot;</span> FastAPI <span>&middot;</span> PostgreSQL <span>&middot;</span> Ollama <span>&middot;</span> Fly.io</div>
-                <div class="proj-links">
-                  <a href="https://github.com/Parusann/ZenithSpectra" target="_blank" rel="noopener" class="btn btn-line btn-sm">GitHub &rarr;</a>
-                  <!-- TODO: add a Live Demo button once the Fly apps are redeployed
-                       (zenithspectra-frontend.fly.dev was unreachable on 2026-07-12) -->
-                </div>
-              </div>
-            </article>
-
-            <article class="car-item" data-name="Bookstore Management System" data-case="oop design" aria-roledescription="slide">
-              <h3 class="car-item-h">Bookstore Management System</h3>
-              <div class="car-plate">
-                <div class="diagram" aria-hidden="true">
-                  <div class="wire">
-                    <div class="wire-top"><span class="wire-dot"></span><span class="wire-dot"></span><span class="wire-dot"></span><span class="wire-title">BookManager v1</span></div>
-                    <div class="wire-toolbar">
-                      <div class="wire-search">Search catalog&hellip;</div>
-                      <div class="wire-add">+ Add title</div>
-                      <div class="wire-count">5,000+</div>
-                    </div>
-                    <div class="wire-body">
-                      <div class="wire-side">
-                        <div class="wire-nav on">Catalog</div>
-                        <div class="wire-nav">Members</div>
-                        <div class="wire-nav">Orders</div>
-                        <div class="wire-nav">Rewards</div>
-                      </div>
-                      <div class="wire-grid">
-                        <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
-                        <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
-                        <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
-                        <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
-                        <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
-                        <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="fig-foot"><b>State</b> pattern &middot; <b>20%</b> &uarr; retention</div>
-                </div>
-                <div class="proj-caption">fig. 02g — interface schematic &middot; <span class="status">oop design</span></div>
-              </div>
-              <div class="car-info">
-                <p class="proj-sum">Java desktop application focused on inventory workflows, authentication, and maintainable OOP design using the State pattern.</p>
-                <ul class="proj-hl">
-                  <li>State Design Pattern for customer status transitions</li>
-                  <li>Dynamic reward points system boosting retention by 20%</li>
-                </ul>
-                <div class="tech-line">Java <span>&middot;</span> Java Swing <span>&middot;</span> UML <span>&middot;</span> OOP Design</div>
-                <div class="proj-links">
-                  <a href="https://github.com/Parusann/BookStoreApp" target="_blank" rel="noopener" class="btn btn-line btn-sm">GitHub &rarr;</a>
-                </div>
-              </div>
-            </article>
-          </div>
-
-          <div class="car-nav">
-            <button type="button" class="car-btn car-prev" aria-label="Previous project">&larr;</button>
-            <div class="car-dots">
-              <button type="button" class="car-dot" aria-label="Go to Pulsar-V" aria-current="true"></button>
-              <button type="button" class="car-dot" aria-label="Go to LaunchLedger" aria-current="false"></button>
-              <button type="button" class="car-dot" aria-label="Go to EdgeSpark" aria-current="false"></button>
-              <button type="button" class="car-dot" aria-label="Go to Parley" aria-current="false"></button>
-              <button type="button" class="car-dot" aria-label="Go to Distributed URL Shortener" aria-current="false"></button>
-              <button type="button" class="car-dot" aria-label="Go to ZenithSpectra" aria-current="false"></button>
-              <button type="button" class="car-dot" aria-label="Go to Bookstore Management System" aria-current="false"></button>
+              <div class="proj-caption">fig. 02a — verification stack &middot; <span class="status">cpu design</span></div>
             </div>
-            <div class="car-count">01 / 07</div>
-            <button type="button" class="car-btn car-next" aria-label="Next project">&rarr;</button>
-          </div>
-        </div>
+            <div>
+              <p class="proj-sum">A 5-stage pipelined RV32I CPU in SystemVerilog, built to be believed &mdash; full forwarding, a load-use interlock and a branch target buffer, with every claim backed by the official compliance suite, formal proofs, and FPGA timing reports committed to the repo.</p>
+              <ul class="proj-hl">
+                <li>Passes the official RISC-V architecture tests against the SAIL reference model (38/38) plus 43/43 riscv-formal bounded proofs per core</li>
+                <li>38.8 MHz post-route on an ECP5-85F, CPI 1.00&ndash;1.27 and 84&ndash;99.6% branch-prediction accuracy measured across four kernels</li>
+              </ul>
+              <div class="tech-line">SystemVerilog <span>&middot;</span> cocotb <span>&middot;</span> SymbiYosys <span>&middot;</span> riscof <span>&middot;</span> Yosys <span>&middot;</span> nextpnr</div>
+              <div class="proj-links">
+                <a href="https://github.com/Parusann/pulsar-v" target="_blank" rel="noopener" class="btn btn-line btn-sm">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </details>
+        <details class="project-entry">
+          <summary id="launchledger-summary"><span>LaunchLedger</span><small>data analytics</small></summary>
+          <article class="project-detail" id="project-launchledger" tabindex="-1" aria-labelledby="launchledger-summary">
+            <div>
+              <div class="diagram" aria-hidden="true">
+                <div class="flow">
+                  <div class="drow"><div class="dnode">GCAT<small>raw TSVs &middot; 2026-07 snapshot</small></div></div>
+                  <div class="darr">&darr; <small>load verbatim</small></div>
+                  <div class="drow"><div class="dnode">DuckDB<small>warehouse</small></div></div>
+                  <div class="darr">&darr; <small>dbt build &middot; 44 tests</small></div>
+                  <div class="drow">
+                    <div class="dnode hit">SQL analyses<small>windowed &middot; exports</small></div>
+                    <div class="dnode">Notebook<small>z-test &middot; shrinkage</small></div>
+                  </div>
+                  <div class="darr">&darr;</div>
+                  <div class="drow"><div class="dnode">Dashboard<small>GitHub Pages &middot; live</small></div></div>
+                </div>
+                <div class="fig-foot"><b>5.8&times;</b> first-flight failure multiple &middot; <b>44</b> dbt tests green</div>
+              </div>
+              <div class="proj-caption">fig. 02b — warehouse lineage &middot; <span class="status">data analytics</span></div>
+            </div>
+            <div>
+              <p class="proj-sum">Vendor due diligence on the orbital launch market &mdash; a DuckDB + dbt warehouse over the full GCAT launch catalog, windowed SQL analyses, and a statistical notebook feeding a live dashboard.</p>
+              <ul class="proj-hl">
+                <li>New rockets fail 5.8&times; more &mdash; flights 1&ndash;5 fail 32.7% vs 5.6% after (two-proportion z-test, z&nbsp;=&nbsp;19.55)</li>
+                <li>Empirical-Bayes shrinkage re-ranks fleet reliability; 44 dbt schema tests keep the warehouse honest</li>
+              </ul>
+              <div class="tech-line">SQL <span>&middot;</span> DuckDB <span>&middot;</span> dbt <span>&middot;</span> Python <span>&middot;</span> GitHub Pages</div>
+              <div class="proj-links">
+                <a href="https://parusann.github.io/LaunchLedger/" target="_blank" rel="noopener" class="btn btn-ink btn-sm">Explore the dashboard &rarr;</a>
+                <a href="https://github.com/Parusann/LaunchLedger" target="_blank" rel="noopener" class="btn btn-line btn-sm">View code &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </details>
+        <details class="project-entry">
+          <summary id="edgespark-summary"><span>EdgeSpark</span><small>ml systems</small></summary>
+          <article class="project-detail" id="project-edgespark" tabindex="-1" aria-labelledby="edgespark-summary">
+            <div>
+              <div class="diagram" aria-hidden="true">
+                <div class="flow">
+                  <div class="drow"><div class="dnode">Drafter<small>INT8/NF4 &middot; proposes</small></div></div>
+                  <div class="darr">&darr; <small>calibrated confidence</small></div>
+                  <div class="drow"><div class="dnode">Policy<small>verify length &#8467;</small></div></div>
+                  <div class="darr">&darr;</div>
+                  <div class="drow">
+                    <div class="dnode hit">Verifier<small>exact accept / reject</small></div>
+                    <div class="dnode">Output<small>token-identical</small></div>
+                  </div>
+                </div>
+                <div class="fig-foot"><b>Token-identical</b> greedy output &middot; <b>9.5 GB</b> measured FP16 peak</div>
+              </div>
+              <div class="proj-caption">fig. 02c — draft / verify loop &middot; <span class="status">ml systems</span></div>
+            </div>
+            <div>
+              <p class="proj-sum">I tested whether a speculative decoder could reproduce the verifier’s output on a single RX 7900 XTX. The hardware run matched Qwen3-4B’s greedy output token for token and used 9.5 GB of peak memory in FP16.</p>
+              <ul class="proj-hl">
+                <li>On the GPU, confidence-gated verification tied the policy that verifies every proposed token.</li>
+                <li>The model projects 43% higher throughput on code and 36% on chat with an INT8 drafter. The quantized hardware run is pending.</li>
+              </ul>
+              <div class="tech-line">Python <span>&middot;</span> PyTorch <span>&middot;</span> ROCm <span>&middot;</span> Transformers <span>&middot;</span> NumPy</div>
+              <div class="proj-links">
+                <a href="https://github.com/Parusann/edgespark" target="_blank" rel="noopener" class="btn btn-line btn-sm">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </details>
+        <details class="project-entry">
+          <summary id="parley-summary"><span>Parley</span><small>desktop tool</small></summary>
+          <article class="project-detail" id="project-parley" tabindex="-1" aria-labelledby="parley-summary">
+            <div>
+              <div class="diagram" aria-hidden="true">
+                <div class="flow">
+                  <div class="drow"><div class="dnode">Hotkey<small>hold &middot; 0.5s pre-roll</small></div></div>
+                  <div class="darr">&darr; <small>TEN-VAD gate</small></div>
+                  <div class="drow"><div class="dnode hit">Whisper<small>Vulkan GPU &middot; warm server</small></div></div>
+                  <div class="darr">&darr; <small>vocab correction</small></div>
+                  <div class="drow"><div class="dnode">Cursor<small>pastes in any app</small></div></div>
+                </div>
+                <div class="fig-foot"><b>~135 ms</b> round-trip &middot; <b>100%</b> offline</div>
+              </div>
+              <div class="proj-caption">fig. 02d — dictation pipeline &middot; <span class="status">desktop tool</span></div>
+            </div>
+            <div>
+              <p class="proj-sum">Push-to-talk voice dictation for Windows — hold a key, speak, and clean text lands at the cursor in any app. Whisper runs entirely on your machine: no account, no telemetry, no network.</p>
+              <ul class="proj-hl">
+                <li>~135 ms warm dictation round-trip with large-v3-turbo held in VRAM by a whisper.cpp Vulkan server</li>
+                <li>Deterministic fuzzy vocab correction snaps near-misses to your own terms with zero hallucination</li>
+                <li>SHA-256-pinned GPU runtime, automatic CPU fallback, built-in doctor and self-test commands, and 186 pytest tests in CI</li>
+              </ul>
+              <p class="case-note">Built on the MIT-licensed <a href="https://github.com/drajb/whisper-local" target="_blank" rel="noopener">whisper-local</a>, extended with the GPU path, overlay, and vocabulary engine.</p>
+              <div class="tech-line">Python <span>&middot;</span> whisper.cpp <span>&middot;</span> faster-whisper <span>&middot;</span> Vulkan <span>&middot;</span> Ollama <span>&middot;</span> Tkinter</div>
+              <div class="proj-links">
+                <a href="https://github.com/Parusann/parley" target="_blank" rel="noopener" class="btn btn-line btn-sm">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </details>
+        <details class="project-entry">
+          <summary id="distributed-url-shortener-summary"><span>Distributed URL Shortener</span><small>backend</small></summary>
+          <article class="project-detail" id="project-distributed-url-shortener" tabindex="-1" aria-labelledby="distributed-url-shortener-summary">
+            <div>
+              <div class="diagram" aria-hidden="true">
+                <div class="flow">
+                  <div class="drow"><div class="dnode">Client<small>GET /:slug</small></div></div>
+                  <div class="darr">&darr;</div>
+                  <div class="drow"><div class="dnode">Go API<small>REST handler</small></div></div>
+                  <div class="darr">&darr; <small>resolve</small></div>
+                  <div class="drow">
+                    <div class="dnode hit">Redis<small>cache hit</small></div>
+                    <div class="dnode">PostgreSQL<small>miss &middot; indexed</small></div>
+                  </div>
+                  <div class="darr">&darr;</div>
+                  <div class="drow"><div class="dnode">Docker<small>containerized</small></div></div>
+                </div>
+                <div class="fig-foot"><b>~3,500</b> req/s &middot; <b>0%</b> errors (k6)</div>
+              </div>
+              <div class="proj-caption">fig. 02e — request path &middot; <span class="status">backend</span></div>
+            </div>
+            <div>
+              <p class="proj-sum">Horizontally scalable link shortener: stateless Go replicas behind nginx, coordination-free ID generation, a Redis-fronted read path, and write-behind click analytics.</p>
+              <ul class="proj-hl">
+                <li>~3,500 req/s at 0% errors on the cached redirect path (k6, 100 VUs, 3 replicas), measured and reproducible</li>
+                <li>Cache-aside with singleflight and negative caching, Redis Lua rate limiting, Prometheus + Grafana</li>
+              </ul>
+              <div class="tech-line">Go <span>&middot;</span> Redis <span>&middot;</span> PostgreSQL <span>&middot;</span> Docker <span>&middot;</span> REST APIs</div>
+              <div class="proj-links">
+                <a href="https://github.com/Parusann/distributed-url-shortener" target="_blank" rel="noopener" class="btn btn-line btn-sm">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </details>
+        <details class="project-entry">
+          <summary id="zenithspectra-summary"><span>ZenithSpectra</span><small>full-stack ai</small></summary>
+          <article class="project-detail" id="project-zenithspectra" tabindex="-1" aria-labelledby="zenithspectra-summary">
+            <div>
+              <div class="diagram" aria-hidden="true">
+                <div class="wire">
+                  <div class="wire-top"><span class="wire-dot"></span><span class="wire-dot"></span><span class="wire-dot"></span><span class="wire-title">ZenithSpectra</span></div>
+                  <div class="wire-toolbar">
+                    <div class="wire-search">Ask with sources&hellip;</div>
+                    <div class="wire-add">Ask AI</div>
+                    <div class="wire-count">live</div>
+                  </div>
+                  <div class="wire-body">
+                    <div class="wire-side">
+                      <div class="wire-nav on">Space</div>
+                      <div class="wire-nav">Quantum</div>
+                      <div class="wire-nav">Theoretical</div>
+                      <div class="wire-nav">Frontier</div>
+                    </div>
+                    <div class="wire-grid">
+                      <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
+                      <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
+                      <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
+                      <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
+                      <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
+                      <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="fig-foot"><b>credibility-ranked</b> sources &middot; <b>grounded</b> Q&amp;A</div>
+              </div>
+              <div class="proj-caption">fig. 02f — interface schematic &middot; <span class="status">full-stack ai</span></div>
+            </div>
+            <div>
+              <p class="proj-sum">AI-powered science intelligence platform tracking live developments in space exploration and frontier physics — ranks source credibility, surfaces trending topics, and answers questions with source-backed summaries.</p>
+              <ul class="proj-hl">
+                <li>Ranks source credibility so readers can judge where every claim comes from</li>
+                <li>Grounded summaries and source-backed Q&amp;A via Gemma 4 (E4B) on Ollama, run as a private Fly GPU app</li>
+                <li>Fine-tuned Gemma 4 E4B with QLoRA (PEFT + TRL) on a Radeon RX 7900 XTX, using generated training data matched to the platform's prompts</li>
+              </ul>
+              <div class="tech-line">Next.js <span>&middot;</span> TypeScript <span>&middot;</span> Tailwind CSS <span>&middot;</span> FastAPI <span>&middot;</span> PostgreSQL <span>&middot;</span> Ollama <span>&middot;</span> Fly.io</div>
+              <div class="proj-links">
+                <a href="https://github.com/Parusann/ZenithSpectra" target="_blank" rel="noopener" class="btn btn-line btn-sm">GitHub &rarr;</a>
+                <!-- TODO: add a Live Demo button once the Fly apps are redeployed
+                     (zenithspectra-frontend.fly.dev was unreachable on 2026-07-12) -->
+              </div>
+            </div>
+          </article>
+        </details>
+        <details class="project-entry">
+          <summary id="bookstore-summary"><span>Bookstore Management System</span><small>oop design</small></summary>
+          <article class="project-detail" id="project-bookstore" tabindex="-1" aria-labelledby="bookstore-summary">
+            <div>
+              <div class="diagram" aria-hidden="true">
+                <div class="wire">
+                  <div class="wire-top"><span class="wire-dot"></span><span class="wire-dot"></span><span class="wire-dot"></span><span class="wire-title">BookManager v1</span></div>
+                  <div class="wire-toolbar">
+                    <div class="wire-search">Search catalog&hellip;</div>
+                    <div class="wire-add">+ Add title</div>
+                    <div class="wire-count">5,000+</div>
+                  </div>
+                  <div class="wire-body">
+                    <div class="wire-side">
+                      <div class="wire-nav on">Catalog</div>
+                      <div class="wire-nav">Members</div>
+                      <div class="wire-nav">Orders</div>
+                      <div class="wire-nav">Rewards</div>
+                    </div>
+                    <div class="wire-grid">
+                      <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
+                      <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
+                      <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
+                      <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
+                      <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
+                      <div class="wire-book"><div class="wire-cover"></div><div class="wire-lines"><div class="wire-line"></div><div class="wire-line short"></div></div></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="fig-foot"><b>Silver / Gold</b> membership &middot; <b>1,000</b> points to reach Gold</div>
+              </div>
+              <div class="proj-caption">fig. 02g — interface schematic &middot; <span class="status">oop design</span></div>
+            </div>
+            <div>
+              <p class="proj-sum">Java desktop application focused on inventory workflows, authentication, and maintainable OOP design using the State pattern.</p>
+              <ul class="proj-hl">
+                <li>State Design Pattern for customer status transitions</li>
+                <li>Customers earn 10 points per Canadian dollar and can redeem 100 points for a dollar off a purchase.</li>
+              </ul>
+              <div class="tech-line">Java <span>&middot;</span> Java Swing <span>&middot;</span> UML <span>&middot;</span> OOP Design</div>
+              <div class="proj-links">
+                <a href="https://github.com/Parusann/BookStoreApp" target="_blank" rel="noopener" class="btn btn-line btn-sm">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </details>
       </div>
 
     </div>
@@ -613,10 +620,13 @@
     <div class="section-header" data-reveal>
       <div class="flabel rv">fig. 04 — research papers</div>
       <h2 class="ftitle rv" id="papers-title">Research Papers.</h2>
-      <p class="fsub rv">Independent technical manuscripts exploring CERN physics, antimatter precision systems, and collider searches for invisible matter.</p>
+      <p class="fsub rv">Independent data analysis and reviews of particle physics experiments at CERN.</p>
     </div>
+    <div id="papers-feature" data-reveal></div>
+    <noscript>
+      <p><a class="btn btn-ink btn-sm" href="assets/papers/05-reconstructing-the-z-boson-peak-from-cern-open-data.pdf">Read the Z-boson analysis (PDF)</a></p>
+    </noscript>
     <div class="papers-intro" data-reveal>
-      <p class="rv">This archive collects long-form technical papers written to practice professional scientific synthesis: turning complex experimental programs into clear arguments, structured evidence, and polished research artifacts.</p>
       <p class="papers-note rv">These are independent portfolio manuscripts and are not peer-reviewed journal publications.</p>
       <div class="papers-tools rv">
         <a class="btn btn-line btn-sm" href="assets/papers/cern-research-papers-pdfs.zip" download>Download All PDFs <span class="btn-arrow">&darr;</span></a>
@@ -713,7 +723,7 @@
         <p class="fsub rv">I'm actively looking for internship and co-op opportunities in software engineering, AI, and systems. Feel free to reach out.</p>
         <div class="contact-status rv">
           <span class="pulse-dot"></span>
-          Available for upcoming co-op &amp; internship terms &mdash; based in Milton, ON
+          Available May 2027 for an 8-, 12-, or 16-month co-op &middot; Milton, ON
         </div>
       </div>
       <div class="con-list">
@@ -755,14 +765,14 @@
   </div>
 </footer>
 
-<script src="js/papers-data.js?v=20260711"></script>
-<script src="js/papers.js?v=20260710"></script>
-<script src="js/main.js?v=20260720b"></script>
+<script src="js/papers-data.js?v=20261127"></script>
+<script src="js/papers.js?v=20261127"></script>
+<script src="js/main.js?v=20261127"></script>
 <!-- Motion libraries (CDN) + the motion layer — loaded last so the base
      experience never waits on them. If any of these fail, the site runs
      exactly as before. Scrolling is native; GSAP only animates content. -->
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" integrity="sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" integrity="sha384-P8VzCVnT9NBUkMrpcIZrJbA7EBjJvh/fJS6PmP+4nLIM284DtsImIv8D0fFjIkeh" crossorigin="anonymous"></script>
-<script src="js/motion.js?v=20260719"></script>
+<script src="js/motion.js?v=20261127"></script>
 </body>
 </html>
