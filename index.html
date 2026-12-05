@@ -100,7 +100,7 @@
         <div class="hero-btns rv">
           <a href="#projects" class="btn btn-ink">View projects <span class="btn-arrow">&darr;</span></a>
           <a href="#contact" class="btn btn-line">Get in touch</a>
-          <a href="assets/Parusan_Natheeswaran_Resume.pdf?v=20261204" class="btn btn-line" download>Download résumé <span class="btn-arrow">&darr;</span></a>
+          <a href="assets/Parusan_Natheeswaran_Resume.pdf?v=20261205" class="btn btn-line" download>Download résumé <span class="btn-arrow">&darr;</span></a>
         </div>
         <div class="hero-links rv">
           <a href="https://github.com/Parusann" target="_blank" rel="noopener"><span class="link-arrow">&rarr;</span> GitHub</a>
@@ -280,32 +280,34 @@
       <div class="further">
         <h3 class="further-title">Further work</h3>
         <details class="project-entry">
-          <summary id="pulsar-v-summary"><span>Pulsar-V</span><small>cpu design</small></summary>
+          <summary id="pulsar-v-summary"><span>Pulsar-V</span><small>cpu design &amp; simulation</small></summary>
           <article class="project-detail" id="project-pulsar-v" tabindex="-1" aria-labelledby="pulsar-v-summary">
             <div>
               <div class="diagram" aria-hidden="true">
                 <div class="flow">
-                  <div class="drow"><div class="dnode">RV32I RTL<small>two cores &middot; SystemVerilog</small></div></div>
-                  <div class="darr">&darr; <small>cocotb &middot; riscv-tests 41/41</small></div>
+                  <div class="drow"><div class="dnode">Pulsar-V RTL<small>five-stage RV32I pipeline</small></div></div>
+                  <div class="darr">&darr; <small>Verilator &middot; Emscripten</small></div>
+                  <div class="drow"><div class="dnode hit">CPU lab<small>editable assembly &middot; 3D pipeline</small></div></div>
+                  <div class="darr">&darr; <small>cycle-by-cycle trace</small></div>
                   <div class="drow">
-                    <div class="dnode hit">riscof vs SAIL<small>38/38 compliant</small></div>
-                    <div class="dnode">riscv-formal<small>43/43 proofs</small></div>
+                    <div class="dnode">Registers<small>retired writes</small></div>
+                    <div class="dnode">Memory<small>reads &amp; writes</small></div>
                   </div>
-                  <div class="darr">&darr; <small>yosys &middot; nextpnr</small></div>
-                  <div class="drow"><div class="dnode">ECP5-85F<small>38.8 MHz &middot; timed</small></div></div>
                 </div>
-                <div class="fig-foot"><b>38/38</b> arch-tests &middot; <b>43/43</b> formal checks</div>
+                <div class="fig-foot"><b>38.82 MHz</b> core-only post-route estimate on ECP5-85F</div>
               </div>
-              <div class="proj-caption">fig. 02a — verification stack &middot; <span class="status">cpu design</span></div>
+              <div class="proj-caption">From SystemVerilog to browser simulation</div>
             </div>
             <div>
-              <p class="proj-sum">A 5-stage pipelined RV32I CPU in SystemVerilog, built to be believed &mdash; full forwarding, a load-use interlock and a branch target buffer, with every claim backed by the official compliance suite, formal proofs, and FPGA timing reports committed to the repo.</p>
               <ul class="proj-hl">
-                <li>Passes the official RISC-V architecture tests against the SAIL reference model (38/38) plus 43/43 riscv-formal bounded proofs per core</li>
-                <li>38.8 MHz post-route on an ECP5-85F, CPI 1.00&ndash;1.27 and 84&ndash;99.6% branch-prediction accuracy measured across four kernels</li>
+                <li><strong>Situation.</strong> Pulsar-V had verified single-cycle and pipelined RV32I cores. Inspecting a hazard still required a local simulator and waveforms.</li>
+                <li><strong>Task.</strong> Let readers run a program and inspect the five-stage pipeline one clock at a time in a browser.</li>
+                <li><strong>Action.</strong> Compiled the SystemVerilog to WebAssembly and linked pipeline, register, and memory signals to a rotatable 3D view.</li>
+                <li><strong>Result.</strong> The lab runs editable assembly in the browser and passes seven automated checks. Each original core passed 43/43 bounded formal checks and 41/41 executed RISC-V tests.</li>
               </ul>
-              <div class="tech-line">SystemVerilog <span>&middot;</span> cocotb <span>&middot;</span> SymbiYosys <span>&middot;</span> riscof <span>&middot;</span> Yosys <span>&middot;</span> nextpnr</div>
+              <div class="tech-line">SystemVerilog <span>&middot;</span> RISC-V <span>&middot;</span> WebAssembly <span>&middot;</span> Verilator <span>&middot;</span> SymbiYosys</div>
               <div class="proj-links">
+                <a href="/pulsar-v/" class="btn btn-ink btn-sm">Open CPU lab &rarr;</a>
                 <a href="https://github.com/Parusann/pulsar-v" target="_blank" rel="noopener" class="btn btn-line btn-sm">GitHub &rarr;</a>
               </div>
             </div>
